@@ -5,7 +5,7 @@
  * Seeds 5 diverse complaints with Priority levels for demo purposes.
  */
 
-const Complaint = require('../models/Complaint');
+const Complaint = require('../models/complaint');
 
 // ─── Seed data ────────────────────────────────────────────────────────────────
 let store = [

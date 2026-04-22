@@ -1,6 +1,6 @@
 const express             = require('express');
 const router              = express.Router();
-const Complaint           = require('../models/Complaint');
+const Complaint           = require('../models/complaint');
 const ComplaintRepository = require('../repositories/ComplaintRepository');
 const notifications       = require('../services/NotificationService');
 
