@@ -7,9 +7,10 @@
 
 | Portal | URL |
 |--------|-----|
-| 🎓 Student Portal (Submit Complaints) | `[FRONTEND_URL]` |
-| 🛡️ Admin Panel (Manage Complaints) | `[FRONTEND_URL]` → Admin Panel tab |
-| 🔌 Backend API (Health Check) | `[BACKEND_URL]/api/health` |
+| 🎓 Student Portal (Submit Complaints) | https://frontend-five-delta-abmxtf4zgy.vercel.app |
+| 🛡️ Admin Panel (Manage Complaints) | https://frontend-five-delta-abmxtf4zgy.vercel.app → Admin Panel tab |
+| 🔌 Backend API (Health Check) | https://ccms-backend-7a2s.onrender.com/api/health |
+| 📦 GitHub Repository | https://github.com/Pankaj-Shinde-07/complaint-management-system |
 
 > **Note:** Data is stored in-memory on the backend. It resets on server restart (Render free tier sleeps after 15 min inactivity). For persistence, connect a MySQL DB using `schema.sql`.
 
